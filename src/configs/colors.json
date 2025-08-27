@@ -1,0 +1,10 @@
+[
+  { "label": "Rojo", "value": "#ED4245", "emoji": "🔴" },
+  { "label": "Naranja", "value": "#E67E22", "emoji": "🟠" },
+  { "label": "Amarillo", "value": "#FFFF00", "emoji": "🟡" },
+  { "label": "Verde", "value": "#57F287", "emoji": "🟢" },
+  { "label": "Azul", "value": "#3498DB", "emoji": "🔵" },
+  { "label": "Morado", "value": "#9B59B6", "emoji": "🟣" },
+  { "label": "Negro", "value": "#23272A", "emoji": "⚫" },
+  { "label": "Blanco", "value": "#FFFFFF", "emoji": "⚪" }
+]
